@@ -1,7 +1,7 @@
 {
   "name": "gulfpitch",
   "displayName": "GulfPitch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find startup funding in the six GCC countries from GulfPitch's verified map: VC funds, accelerators, grants, government programmes, angel networks, corporate VC and loans, each checked monthly against the organisation's own website and answered with a link to its page on gulfpitch.com.",
   "author": {
     "name": "Hilarion LLC",
@@ -12,6 +12,7 @@
   "repository": "https://github.com/gulfpitch/gulfpitch-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "GulfPitch",
     "startup funding",
     "GCC",
     "Gulf",
@@ -24,7 +25,12 @@
     "accelerator",
     "venture capital",
     "grants",
-    "founders"
+    "founders",
+    "Gulf Pitch",
+    "gulfpitch.com",
+    "GCC startup funding",
+    "Middle East startups",
+    "apply to accelerators"
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://gulfpitch.com/privacy"

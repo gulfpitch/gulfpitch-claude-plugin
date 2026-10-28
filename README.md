@@ -1,6 +1,6 @@
 # GulfPitch — GCC startup funding for Claude
 
-GulfPitch is the verified map of startup funding in the six GCC countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. It covers more than 370 VC funds, accelerators, grants, government programmes, angel networks, corporate VCs and loan schemes. Every entry is taken from the organisation's own website or application form and re-checked every month; each answer carries the month it was last checked and links to the programme's page on gulfpitch.com.
+GulfPitch is the verified map of startup funding in the six GCC countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. It covers more than 390 VC funds, accelerators, grants, government programmes, angel networks, corporate VCs and loan schemes. Every entry is taken from the organisation's own website or application form and re-checked every month; each answer carries the month it was last checked and links to the programme's page on gulfpitch.com.
 
 This plugin gives Claude the GulfPitch connector and a skill that tells Claude how to use it.
 
@@ -32,6 +32,12 @@ From claude.ai: Settings → Plugins → search "GulfPitch". In Claude Code:
 ```
 /plugin install gulfpitch --marketplace gulfpitch/gulfpitch-claude-plugin
 ```
+
+## Related
+
+- [Which AI knows Gulf funding?](https://huggingface.co/spaces/gulfpitch/gulf-funding-benchmark) — open benchmark on Hugging Face: models answer alone and with the GulfPitch record
+- [GulfPitch on Hugging Face](https://huggingface.co/gulfpitch)
+- [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac9621bbd5481919db124d8ee0c97ed)
 
 ## Support
 

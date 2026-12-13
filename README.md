@@ -34,12 +34,6 @@ From claude.ai: Settings → Plugins → search "GulfPitch". In Claude Code:
 /plugin install gulfpitch --marketplace gulfpitch/gulfpitch-claude-plugin
 ```
 
-## Related
-
-- [Which AI knows Gulf funding?](https://huggingface.co/spaces/gulfpitch/gulf-funding-benchmark) — open benchmark on Hugging Face: models answer alone and with the GulfPitch record
-- [GulfPitch on Hugging Face](https://huggingface.co/gulfpitch)
-- [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac9621bbd5481919db124d8ee0c97ed)
-
 ## Support
 
 hello@gulfpitch.com · [gulfpitch.com/support](https://gulfpitch.com/support)

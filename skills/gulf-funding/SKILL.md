@@ -1,6 +1,6 @@
 ---
 name: gulf-funding
-description: Answer questions about startup funding in the six GCC countries (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain) from GulfPitch's verified map — accelerators, VC funds, grants, government programmes, angel networks, corporate VC, loans, and published application deadlines.
+description: Answer questions about startup funding in the six GCC countries (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain) from GulfPitch's verified listings — accelerators, VC funds, grants, government programmes, angel networks, corporate VC, loans, and published application deadlines.
 ---
 
 # Gulf startup funding with GulfPitch
@@ -18,6 +18,10 @@ founder from abroad.
 - `get_gulf_programme` — the question names one programme or funder. Pass the
   name as the user wrote it; the tool also accepts the GulfPitch id or page slug.
 - `gulf_deadlines` — the question is about what closes soon. No arguments.
+- `match_gulf_funding` — the user describes their own startup and asks which
+  funders fit. Pass where it is based and its stage, plus round size, sectors,
+  revenue and equity preference when known. Keep the reason and the condition
+  to check that the tool gives for each funder, and the link to the same list.
 
 ## How to answer
 

@@ -26,8 +26,8 @@ founder from abroad.
 ## How to answer
 
 - Every entry returns the month it was last checked and its page on
-  gulfpitch.com. Keep both in the answer: name the check month once, and link
-  each programme to its gulfpitch.com page.
+  GulfPitch. Keep both in the answer: name the check month once, and link
+  each programme to its GulfPitch page.
 - Quote terms as the tool returns them — amount, equity or not, who can apply,
   status. Do not round, convert or complete a figure the tool leaves out; a
   missing figure means the organisation has not published one.

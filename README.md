@@ -1,6 +1,6 @@
 # GulfPitch — GCC startup funding for Claude
 
-GulfPitch lists verified startup funding in the six GCC countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. It covers more than 450 VC funds, accelerators, grants, government programmes, angel networks, corporate VCs and loan schemes. Every entry is taken from the organisation's own website or application form and re-checked every month; each answer carries the month it was last checked and links to the programme's page on gulfpitch.com.
+GulfPitch lists verified startup funding in the six GCC countries: Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain. It covers more than 480 VC funds, accelerators, grants, government programmes, angel networks, corporate VCs and loan schemes. Every entry is taken from the organisation's own website or application form and re-checked every month; each answer carries the month it was last checked and links to the programme's page on gulfpitch.com.
 
 This plugin gives Claude the GulfPitch connector and a skill that tells Claude how to use it.
 
@@ -28,11 +28,7 @@ The programme data is not part of this repository and stays on gulfpitch.com; th
 
 ## Install
 
-From claude.ai: Settings → Plugins → search "GulfPitch". In Claude Code:
-
-```
-/plugin install gulfpitch --marketplace gulfpitch/gulfpitch-claude-plugin
-```
+From claude.ai: Settings → Plugins → search "GulfPitch". In Claude Code, install the plugin "gulfpitch" from the marketplace "gulfpitch/gulfpitch-claude-plugin".
 
 ## Support
 

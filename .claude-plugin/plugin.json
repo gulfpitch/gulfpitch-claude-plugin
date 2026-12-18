@@ -1,7 +1,7 @@
 {
   "name": "gulfpitch",
   "displayName": "GulfPitch",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Find startup funding in the six GCC countries on GulfPitch: more than 450 verified VC funds, accelerators, grants, government programmes, angel networks, corporate VC and loans, each checked monthly against the organisation's own website and answered with a link to its page on gulfpitch.com.",
   "author": {
     "name": "Hilarion LLC",

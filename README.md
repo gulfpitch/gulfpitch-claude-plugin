@@ -15,7 +15,7 @@ This plugin gives Claude the GulfPitch connector and a skill that tells Claude h
 
 ## What is inside
 
-- **Connector**: the remote MCP server at `https://gulfpitch.com/mcp`, read-only, no account and no sign-in. Four tools: `search_gulf_funding` (search by words, country, type, stage, open applications, no equity, open to founders from abroad), `get_gulf_programme` (one programme in full), `gulf_deadlines` (published application deadlines that have not passed, nearest first), `match_gulf_funding` (ranks the funders for one startup from where it is based, its stage, round, sectors, revenue and equity preference, the same ranking as gulfpitch.com/match).
+- **Connector**: the GulfPitch remote MCP server, read-only, no account and no sign-in. Four tools: `search_gulf_funding` (search by words, country, type, stage, open applications, no equity, open to founders from abroad), `get_gulf_programme` (one programme in full), `gulf_deadlines` (published application deadlines that have not passed, nearest first), `match_gulf_funding` (ranks the funders for one startup from where it is based, its stage, round, sectors, revenue and equity preference, the same ranking as GulfPitch Match).
 - **Skill `gulf-funding`**: when to use which tool and how to answer — quote terms as published, keep the source link and the check month, name a mismatch instead of presenting it as a match, give the programme's own from-abroad condition, say so when a country is not covered, never apply on the user's behalf, information rather than advice.
 
 ## What it runs, sends and fetches

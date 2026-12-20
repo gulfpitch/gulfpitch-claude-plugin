@@ -20,22 +20,16 @@ This plugin gives Claude the GulfPitch connector and a skill that tells Claude h
 
 ## What it runs, sends and fetches
 
-The plugin runs no code on your machine and has no hooks or scripts. The only network destination is `https://gulfpitch.com/mcp`, which receives the search words and filters Claude sends and answers from the same public data shown on gulfpitch.com. GulfPitch does not store these requests. Details: [Privacy](https://gulfpitch.com/privacy#connector), [Terms](https://gulfpitch.com/terms), [AI connector](https://gulfpitch.com/connect).
+The plugin runs no code on your machine and has no hooks or scripts. The only network destination is the GulfPitch connector, which receives the search words and filters Claude sends and answers from the same public data shown on GulfPitch. GulfPitch does not store these requests. The privacy policy and terms are on the GulfPitch website.
 
 ## Data
 
 The programme data is not part of this repository and stays on GulfPitch; this repository contains only the connector configuration and the skill. Answers are information, not advice: a programme's terms are whatever its own documents say, and figures the organisation has not published are left out rather than estimated.
 
-## Install
+## Getting it
 
-From claude.ai: Settings → Plugins → search "GulfPitch". In Claude Code:
-
-```
-/plugin install gulfpitch --marketplace gulfpitch/gulfpitch-claude-plugin
-```
+In Claude: Settings → Plugins → search "GulfPitch".
 
 ## Support
 
-hello@gulfpitch.com · [gulfpitch.com/support](https://gulfpitch.com/support)
-
-Operated by Hilarion LLC (QFC No. 05218), Doha, Qatar.
+Through the contact page on the GulfPitch website.
